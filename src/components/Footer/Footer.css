@@ -1,0 +1,100 @@
+.footer {
+  text-align: left !important;
+}
+
+.footer .container,
+.footer .row {
+  text-align: left !important;
+}
+
+.footer ul {
+  padding-left: 0;
+}
+
+.footer ul li {
+  list-style: none;
+  margin-bottom: 0.5rem;
+}
+
+.footer-logo,
+.footer-store-icon,
+.footer-social-icon {
+  display: block;
+  margin-left: 0;
+}
+
+.footer a {
+  display: inline-block;
+}
+
+
+.footer ul li {
+  margin-bottom: 0.5rem;
+  padding: 1.5px;
+  
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #000;
+}
+
+.footer ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer img {
+  width: 24px;
+  height: 24px;
+  margin: 0 10px;
+  
+}
+
+.footer-logo {
+  width: 100%; /* Adjust the width to fit the container */
+  max-width: 200px; /* Maximum width */
+  height: auto; /* Maintain aspect ratio */
+  
+}
+
+.footer-store-icon {
+  width: 100%; /* Adjust the width to fit the container */
+  max-width: 150px; /* Maximum width */
+  height: auto; /* Maintain aspect ratio */
+}
+
+.footer-social-icon {
+  width: 30px;
+  height: auto;
+}
+
+.Lpara {
+  color: #5f5f5f; /* Light black (ash) color */
+}
+
+.home-link-container {
+  text-align: left; /* Aligns text to the left */
+  margin-left: 0; /* Optional: Adjust if there is any unwanted margin */
+}
+
+.home-link {
+  font-weight: bold;
+}
+
+.arrow {
+  font-weight: bold;
+}
+
+.Lhello{
+  padding-top: 100px;
+}
+.footer-logo,
+.footer-store-icon,
+.footer-social-icon {
+  display: inline-block;
+  margin-left: 0;
+}
+
+.footer a {
+  display: inline-block;
+}

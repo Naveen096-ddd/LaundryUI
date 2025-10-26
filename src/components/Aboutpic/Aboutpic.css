@@ -1,0 +1,54 @@
+/* Aboutpic.css */
+@media (max-width: 768px) {
+    .row {
+       
+      flex-direction: row;
+    }
+    .col-md-5 {
+      margin-bottom: 20px;
+    }
+    .heading {
+      font-size: 24px;
+    }
+    .sub-heading {
+      font-size: 16px;
+    }
+    .text {
+      font-size: 14px;
+    }
+    .link {
+      font-size: 14px;
+      color: #007bff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .hr {
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+  }
+  /* Aboutpic.css */
+@media (max-width: 992px) {
+    .col-md-5 {
+      margin-bottom: 20px;
+    }
+  }
+  @media (max-width: 768px) {
+    .row {
+      flex-direction: flex;
+    }
+    .img-fluid1{
+        width: 270px;
+        height: 20%;
+        margin-right: 150px;
+    }
+    .col-md-7 {
+      margin-top: 20px;
+    }
+    .hr {
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+  }
+  
+  

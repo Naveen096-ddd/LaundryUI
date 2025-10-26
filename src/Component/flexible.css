@@ -1,0 +1,139 @@
+.flexi {
+    display: flex;
+    width: 100%;
+    margin-top: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.flexi1{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  margin-left: 50px;
+  margin-right: 30px;
+  padding-top: 30px;
+}
+.flexi1 .fl{
+  font-size: 18px;
+  font-weight: lighter;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.sche{
+  padding-top: 10px;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+.f-plan{
+  font-size: 18px;
+  padding-bottom: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.flexi2 img{
+  padding-top: 30px;
+  width: 500px;
+  height: 400px;
+  margin-left: 100px;
+  margin-right: 50px;
+  float: left;
+    /* margin-right: 80px; */
+}
+.span {
+  display: flex;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+.span img {
+  margin-right: 10px;
+}
+.span .f1 {
+  margin: 0;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  .flexi {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .flexi1 {
+      margin-left: 0;
+      padding: 0 20px;
+  }
+
+  .flexi2 img {
+      width: 100%;
+      height: auto;
+      margin-left: 0;
+  }
+
+  .sche {
+      font-size: 32px;
+  }
+
+  .plan {
+      font-size: 14px;
+  }
+
+  .span h5 {
+      font-size: 14px;
+  }
+}
+
+@media (min-width: 480px) {
+  .sche {
+      font-size: 24px;
+  }
+
+  .plan {
+      font-size: 12px;
+  }
+
+  .span h5 {
+      font-size: 12px;
+  }
+}
+@media (min-width:500px) and (max-width: 1080px) {
+  .flexi {
+      flex-direction: row;
+      align-items: center;
+      max-width: 100%;
+      overflow-x: hidden;
+  }
+
+  .flexi1 {
+      margin-left: 20px;
+      margin-right: 20px;
+      padding-top: 20px;
+  }
+
+  .sche {
+      font-size: 30px;
+  }
+
+  .plan {
+      font-size: 14px;
+  }
+
+  .flexi2 img {
+      width: 100%;
+      height: auto;
+      margin: 20px;
+      
+  }
+  
+  .span {
+      flex-direction: row;
+      align-items: flex-start;
+  }
+
+  .span img {
+      margin-right: 0;
+      margin-bottom: 10px;
+  }
+
+  .span h5 {
+      font-size: 14px;
+  }
+}

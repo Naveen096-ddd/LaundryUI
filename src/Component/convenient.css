@@ -1,0 +1,162 @@
+.convenient {
+    display: flex;
+    width: 100%;
+    margin-top: 50px;
+}
+.convenient1{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  margin-left: 50px;
+  margin-right: 60px;
+  padding-top: 30px;
+}
+.convenient1 .con{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+.convenient-sche{
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 10px;
+  font-size: 40px;
+  font-weight: bold;
+  color:black;
+}
+.convenient-plan{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  padding-bottom: 10px;
+  color: black;
+}
+.convenient3 img{
+  padding-top: 70px;
+    width: 550px;
+    height: 400px;
+    margin-left: 40px;
+    float: left;
+    margin-right: 40px;
+}
+.convenient-span {
+  display: flex;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+.convenient-span img {
+  margin-right: 10px;
+}
+.convenient-span h5 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+@media (max-width: 767px) {
+  .convenient {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .convenient1 {
+    margin-top: 10px;
+      margin-left: 0;
+      padding: 0 20px;
+  }
+
+  .convenient3 img {
+      width: 100%;
+      height: auto;
+      margin-left: 0;
+  }
+
+  .convenient-sche {
+      font-size: 32px;
+  }
+
+  .convenient-plan {
+      font-size: 14px;
+  }
+
+  .convenient-span h5 {
+      font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .convenient-sche {
+      font-size: 24px;
+  }
+
+  .-convenientplan {
+      font-size: 12px;
+  }
+
+  .convenient-span h5 {
+      font-size: 12px;
+  }
+}
+
+@media (min-width:500px) and (max-width: 1080px) {
+  .convenient {
+    flex-direction: row;
+    align-items: center;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.convenient1 {
+    padding-top: 20px;
+    color: black;
+}
+
+.convenient-sche {
+    font-size: 30px;
+    color: black;
+}
+
+.convenient-plan {
+    font-size: 14px;
+    color: black;
+}
+
+.convenient3 img {
+    width: 400px;
+    height: 400px;
+}
+.convenient-span {
+    flex-direction: row;
+}
+
+.convenient-span img {
+    margin-right: 0;
+    margin-bottom: 10px;
+}
+
+.convenient-span h5 {
+    font-size: 14px;
+}
+}
+
+/* @media (max-width: 900px) {
+  .convenient {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .convenient1 {
+      margin-left: 0; 
+      margin-right: 0;
+      text-align: center;
+      padding-top: 20px;
+  }
+
+  .convenient3 img {
+      width: 100%; 
+      height: auto; 
+      margin-left: 0;
+      margin-right: 0; 
+      padding-top: 20px;
+  }
+
+  .convenient-plan {
+      text-align: center;
+  }
+} */
